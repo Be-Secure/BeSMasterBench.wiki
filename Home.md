@@ -16,7 +16,7 @@ BeSBench tackles this complexity by acting as a **'bench of benches'**:
 * **Standardizes:** Leverages Be-Secure environments and playbooks for consistent, reproducible execution.
 * **Contextualizes:** Incorporates use-case specific weighting (via profiles) to generate meaningful, actionable risk scores (Roadmap: Open TAVOSS Score).
 
-## Navigating this Wiki
+## Learn more about
 
 * **[[Terminology]]**: Understand key terms like Safety, Security, Intrinsic, Extrinsic.
 * **[[BeSBench Approach]]**: Learn about the step-by-step methodology.
